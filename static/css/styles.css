@@ -1400,3 +1400,128 @@ ul {
 #ctaWavePath {
   animation: ctaWaveMotion 10s ease-in-out infinite;
 }
+/* ══════════════════════════════════════════════════════
+   DevRise Solutions – "Our talent has been placed in"
+   REPLACE the old version at the bottom of your styles.css
+   with this entire block
+   ══════════════════════════════════════════════════════ */
+
+/* ═══════════════ TALENT PLACED SECTION ═══════════════ */
+.placed-section {
+  background: #ffffff;
+  padding: 4.5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.placed-section::before,
+.placed-section::after {
+  content: '';
+  position: absolute;
+  left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--border) 15%, var(--border) 85%, transparent);
+}
+.placed-section::before { top: 0; }
+.placed-section::after  { bottom: 0; }
+
+/* ── Heading ── */
+.placed-heading {
+  text-align: center;
+  padding: 0 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.placed-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 700;
+  color: var(--fg);
+  line-height: 1.2;
+}
+
+.placed-accent { color: var(--teal); }
+
+.placed-divider {
+  width: 3.5rem;
+  height: 3px;
+  background: var(--teal);
+  border-radius: 99px;
+  margin: 1rem auto 0;
+}
+
+/* ═══════════════ MARQUEE ═══════════════ */
+.marquee-wrap {
+  position: relative;
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent 0%, #000 6%, #000 94%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 6%, #000 94%, transparent 100%);
+}
+
+.marquee-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: devriseTicker 36s linear infinite;
+}
+
+.marquee-wrap:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes devriseTicker {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ── Individual logo tile ── */
+.logo-tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4rem;
+  height: 130px;
+  flex-shrink: 0;
+  position: relative;
+  cursor: default;
+  user-select: none;
+}
+
+/* Thin vertical divider between logos */
+.logo-tile + .logo-tile::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 40px;
+  background: var(--border);
+}
+
+/* The SVG logo itself — MUCH bigger now */
+.logo-svg {
+  height: 72px;
+  width: auto;
+  max-width: 280px;
+  display: block;
+  filter: grayscale(1) opacity(0.45);
+  transition: filter 0.35s ease, transform 0.35s ease;
+}
+
+.logo-tile:hover .logo-svg {
+  filter: grayscale(0) opacity(1);
+  transform: scale(1.08);
+}
+
+/* ═══════════════ RESPONSIVE ═══════════════ */
+@media (max-width: 768px) {
+  .placed-section  { padding: 3rem 0; }
+  .placed-title    { font-size: 1.8rem; }
+  .logo-tile       { padding: 0 2.5rem; height: 100px; }
+  .logo-svg        { height: 52px; }
+  .marquee-wrap {
+    mask-image: linear-gradient(to right, transparent 0%, #000 4%, #000 96%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 4%, #000 96%, transparent 100%);
+  }
+}
