@@ -16,6 +16,7 @@ SECRET_KEY = 'django-insecure-your-secret-key-change-this-in-production'
 DEBUG = True
 
 ALLOWED_HOSTS = ['devrisesolutions.com', 'www.devrisesolutions.com', '.railway.app']
+CSRF_TRUSTED_ORIGINS = ['https://devrisesolutions.com', 'https://www.devrisesolutions.com']
 
 
 # Application definition
