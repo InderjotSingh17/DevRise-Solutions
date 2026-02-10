@@ -1,0 +1,1 @@
+# DevRise Solutions Django Project
