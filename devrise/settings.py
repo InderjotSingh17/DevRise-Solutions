@@ -18,17 +18,6 @@ DEBUG = True
 ALLOWED_HOSTS = ['devrisesolutions.com', 'www.devrisesolutions.com', '.railway.app']
 CSRF_TRUSTED_ORIGINS = ['https://devrisesolutions.com', 'https://www.devrisesolutions.com']
 
-# Redirect all HTTP requests to HTTPS
-SECURE_SSL_REDIRECT = True
-
-# Ensure cookies are only sent over HTTPS
-SESSION_COOKIE_SECURE = True
-CSRF_COOKIE_SECURE = True
-
-# Add HSTS to tell browsers to always use HTTPS (start with a small value like 3600 to test)
-SECURE_HSTS_SECONDS = 3600
-SECURE_HSTS_INCLUDE_SUBDOMAINS = True
-SECURE_HSTS_PRELOAD = True
 
 
 # Application definition
