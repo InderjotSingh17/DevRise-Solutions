@@ -15,7 +15,7 @@ SECRET_KEY = 'django-insecure-your-secret-key-change-this-in-production'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['*']
+ALLOWED_HOSTS = ['devrisesolutions.com', 'www.devrisesolutions.com', '.railway.app']
 
 
 # Application definition
