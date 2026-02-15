@@ -1,0 +1,225 @@
+/* Careers Page Styles */
+.careers-hero {
+  position: relative;
+  background: var(--gradient-hero);
+  padding: 10rem 1.5rem 6rem;
+  overflow: hidden;
+}
+
+.careers-hero-content {
+  max-width: 900px;
+  text-align: center;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.careers-hero-title {
+  font-size: clamp(2.75rem, 6vw, 5rem);
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-serif);
+}
+
+.careers-hero-subtitle {
+  font-size: clamp(1.125rem, 2.2vw, 1.5rem);
+  color: rgba(245, 247, 250, 0.8);
+  line-height: 1.7;
+}
+
+.why-devrise-section {
+  background: var(--white);
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .benefits-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.benefit-card {
+  padding: 2.5rem 2rem;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  text-align: center;
+  transition: all 0.3s;
+  box-shadow: var(--shadow-sm);
+}
+
+.benefit-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(13, 148, 136, 0.3);
+}
+
+.benefit-icon {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  background: rgba(13, 148, 136, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  transition: all 0.3s;
+}
+
+.benefit-card:hover .benefit-icon {
+  background: var(--teal);
+  transform: scale(1.1);
+}
+
+.benefit-icon svg {
+  width: 2rem;
+  height: 2rem;
+  color: var(--teal);
+  transition: color 0.3s;
+}
+
+.benefit-card:hover .benefit-icon svg {
+  color: var(--white);
+}
+
+.benefit-title {
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: var(--fg);
+  margin-bottom: 1rem;
+  font-family: var(--font-serif);
+}
+
+.benefit-text {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.open-positions-section {
+  background: var(--bg-light);
+}
+
+.positions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.position-card {
+  padding: 2.5rem;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.3s;
+  box-shadow: var(--shadow-sm);
+}
+
+.position-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(13, 148, 136, 0.3);
+}
+
+.position-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-bottom: 1.25rem;
+}
+
+.position-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--fg);
+  margin-bottom: 0.75rem;
+  font-family: var(--font-serif);
+}
+
+.position-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.position-meta span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.position-meta svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.position-apply-btn {
+  padding: 0.75rem 1.75rem;
+  background: var(--teal);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s;
+  white-space: nowrap;
+  display: inline-block;
+}
+
+.position-apply-btn:hover {
+  background: var(--teal-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-teal);
+}
+
+.position-description {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.view-all-positions {
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .careers-hero {
+    padding: 8rem 1.5rem 5rem;
+  }
+
+  .benefit-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .position-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .position-header {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .position-apply-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
