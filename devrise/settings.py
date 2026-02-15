@@ -112,7 +112,7 @@ WSGI_APPLICATION = 'devrise.wsgi.application'
 # ============================================================================
 
 # Railway provides DATABASE_URL automatically if you add MySQL plugin
-DATABASE_URL = os.environ.get('DATABASE_URL')
+DATABASE_URL = os.environ.get('MYSQL_URL')
 
 if DATABASE_URL:
     # Production: Use Railway MySQL database
