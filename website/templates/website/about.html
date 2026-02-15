@@ -1,0 +1,515 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | DevRise Solutions</title>
+  <meta name="description" content="Learn about DevRise Solutions - a global leader in talent staffing, consulting, and workforce training. Discover our mission, values, and the team behind our success." />
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="{% static 'css/styles.css' %}" />
+  <link rel="stylesheet" href="{% static 'css/about.css' %}" />
+</head>
+<body>
+  <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+  <nav id="navbar" class="navbar navbar-solid">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="{% url 'website:home' %}" class="nav-logo">
+        <div class="logo-icon">
+          <span class="logo-letter">D</span>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">DevRise</span>
+          <span class="logo-sub">Solutions</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <div class="nav-links" id="navLinks">
+        <div class="nav-item">
+          <a href="{% url 'website:about' %}" class="nav-link active">About</a>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="{% url 'website:services' %}" class="nav-link">
+            Services <i data-lucide="chevron-down" class="nav-chevron"></i>
+          </a>
+          <div class="dropdown-menu">
+            <a href="{% url 'website:services' %}#talent-staffing" class="dropdown-link">Talent Staffing</a>
+            <a href="{% url 'website:services' %}#consulting" class="dropdown-link">Consulting Services</a>
+            <a href="{% url 'website:services' %}#university" class="dropdown-link">DevRise University</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="{% url 'website:industries' %}" class="nav-link">Industries</a>
+        </div>
+        <div class="nav-item">
+          <a href="{% url 'website:insights' %}" class="nav-link">Insights</a>
+        </div>
+        <div class="nav-item">
+          <a href="{% url 'website:careers' %}" class="nav-link">Careers</a>
+        </div>
+
+      <!-- Desktop CTA -->
+      <a href="{% url 'website:contact' %}" class="btn-primary-corporate nav-cta">Get in Touch</a>
+
+      <!-- Mobile Toggle -->
+      <button id="mobileToggle" class="mobile-toggle" aria-label="Toggle menu">
+        <i data-lucide="menu" id="menuIcon"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="{% url 'website:about' %}" class="mobile-link">About</a>
+      <a href="{% url 'website:home' %}#services" class="mobile-link">Services</a>
+      <a href="{% url 'website:home' %}#industries" class="mobile-link">Industries</a>
+      <a href="{% url 'website:home' %}#insights" class="mobile-link">Insights</a>
+      <a href="{% url 'website:home' %}#careers" class="mobile-link">Careers</a>
+      <a href="{% url 'website:contact' %}" class="btn-primary-corporate mobile-cta">Get in Touch</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════ ABOUT HERO ═══════════════════════ -->
+  <section class="about-hero">
+    <div class="gradient-orb orb-hero-1"></div>
+    <div class="gradient-orb orb-hero-2"></div>
+    <canvas id="aboutParticleCanvas" class="particle-canvas"></canvas>
+    
+    <div class="container about-hero-content">
+      <div class="breadcrumb">
+        <a href="{% url 'website:home' %}">Home</a>
+        <i data-lucide="chevron-right"></i>
+        <span>About Us</span>
+      </div>
+      
+      <h1 class="about-hero-title animate-on-scroll" data-animation="fade-up">
+        Building the <span class="text-gradient-teal">Future of Work</span>
+      </h1>
+      
+      <p class="about-hero-subtitle animate-on-scroll" data-animation="fade-up" data-delay="200">
+        For over a decade, DevRise Solutions has been empowering global enterprises through exceptional talent, strategic consulting, and innovative workforce development programs.
+      </p>
+
+      <div class="hero-stats animate-on-scroll" data-animation="fade-up" data-delay="400">
+        <div class="hero-stat">
+          <div class="stat-number" data-counter="10" data-suffix="+">0+</div>
+          <div class="stat-label">Years of Excellence</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-number" data-counter="150" data-suffix="+">0+</div>
+          <div class="stat-label">Global Clients</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-number" data-counter="35" data-suffix="+">0+</div>
+          <div class="stat-label">Countries</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ OUR STORY ═══════════════════════ -->
+  <section class="story-section section-padding">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-content animate-on-scroll" data-animation="fade-right">
+          <span class="section-tag">Our Story</span>
+          <h2 class="section-title text-left">
+            A Journey of <span class="text-gradient-teal">Innovation & Growth</span>
+          </h2>
+          <div class="divider-teal divider-left"></div>
+          
+          <div class="story-text">
+            <p>
+              DevRise Solutions was founded with a singular vision: to transform how organizations connect with talent and achieve their strategic objectives. What began as a specialized staffing firm has evolved into a comprehensive workforce solutions partner serving Fortune 500 companies and innovative startups alike.
+            </p>
+            <p>
+              Our journey has been marked by continuous innovation, strategic expansion, and an unwavering commitment to excellence. From our headquarters in Montreal to offices across North America, we've built a global network of industry experts, consultants, and educators dedicated to solving the most complex workforce challenges.
+            </p>
+            <p>
+              Today, DevRise stands as a trusted partner to organizations across technology, financial services, healthcare, energy, manufacturing, and government sectors. Our integrated approach—spanning talent acquisition, strategic consulting, and professional development—positions us uniquely to deliver sustainable, long-term value.
+            </p>
+          </div>
+
+          <div class="story-cta">
+            <a href="{% url 'website:contact' %}" class="btn-primary-corporate btn-hover-scale">
+              Partner With Us
+              <i data-lucide="arrow-right" class="btn-icon"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="story-visual animate-on-scroll" data-animation="fade-left">
+          <div class="visual-card card-1">
+            <div class="card-icon">
+              <i data-lucide="trophy"></i>
+            </div>
+            <h4>Industry Recognition</h4>
+            <p>Award-winning excellence in talent solutions and consulting services</p>
+          </div>
+          <div class="visual-card card-2">
+            <div class="card-icon">
+              <i data-lucide="globe-2"></i>
+            </div>
+            <h4>Global Reach</h4>
+            <p>Operating across 35+ countries with local expertise</p>
+          </div>
+          <div class="visual-card card-3">
+            <div class="card-icon">
+              <i data-lucide="users-round"></i>
+            </div>
+            <h4>Expert Team</h4>
+            <p>200+ consultants and industry specialists worldwide</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ MISSION & VALUES ═══════════════════════ -->
+  <section class="values-section section-padding section-gray">
+    <div class="gradient-orb orb-section orb-values-1"></div>
+    <div class="gradient-orb orb-section orb-values-2"></div>
+
+    <div class="container">
+      <div class="section-header animate-on-scroll" data-animation="fade-up">
+        <span class="section-tag">Our Foundation</span>
+        <h2 class="section-title">Mission, Vision & Values</h2>
+        <div class="divider-teal"></div>
+      </div>
+
+      <!-- Mission & Vision -->
+      <div class="mission-vision-grid">
+        <div class="mv-card animate-on-scroll" data-animation="fade-up" data-delay="0">
+          <div class="mv-icon">
+            <i data-lucide="target"></i>
+          </div>
+          <h3 class="mv-title">Our Mission</h3>
+          <p class="mv-text">
+            To empower organizations worldwide by delivering exceptional talent, strategic consulting, and innovative workforce development programs that drive sustainable growth and competitive advantage.
+          </p>
+        </div>
+
+        <div class="mv-card animate-on-scroll" data-animation="fade-up" data-delay="200">
+          <div class="mv-icon">
+            <i data-lucide="eye"></i>
+          </div>
+          <h3 class="mv-title">Our Vision</h3>
+          <p class="mv-text">
+            To be the global leader in integrated workforce solutions, recognized for our innovation, integrity, and transformative impact on the future of work.
+          </p>
+        </div>
+      </div>
+
+      <!-- Core Values -->
+      <div class="core-values-header animate-on-scroll" data-animation="fade-up">
+        <h3 class="values-subtitle">Core Values That Guide Us</h3>
+      </div>
+
+      <div class="values-grid-expanded">
+        <div class="value-card-expanded animate-on-scroll" data-animation="fade-up" data-delay="0">
+          <div class="value-number">01</div>
+          <div class="value-icon-wrap">
+            <div class="value-icon"><i data-lucide="shield-check"></i></div>
+          </div>
+          <h4 class="value-title">Integrity First</h4>
+          <p class="value-text">
+            We uphold the highest ethical standards in every engagement, building trust through transparency, honesty, and accountability.
+          </p>
+        </div>
+
+        <div class="value-card-expanded animate-on-scroll" data-animation="fade-up" data-delay="100">
+          <div class="value-number">02</div>
+          <div class="value-icon-wrap">
+            <div class="value-icon"><i data-lucide="award"></i></div>
+          </div>
+          <h4 class="value-title">Excellence</h4>
+          <p class="value-text">
+            We are relentless in our pursuit of quality, continuously raising the bar for ourselves and the industry.
+          </p>
+        </div>
+
+        <div class="value-card-expanded animate-on-scroll" data-animation="fade-up" data-delay="200">
+          <div class="value-number">03</div>
+          <div class="value-icon-wrap">
+            <div class="value-icon"><i data-lucide="lightbulb"></i></div>
+          </div>
+          <h4 class="value-title">Innovation</h4>
+          <p class="value-text">
+            We embrace change and leverage emerging technologies to create cutting-edge solutions for evolving workforce challenges.
+          </p>
+        </div>
+
+        <div class="value-card-expanded animate-on-scroll" data-animation="fade-up" data-delay="300">
+          <div class="value-number">04</div>
+          <div class="value-icon-wrap">
+            <div class="value-icon"><i data-lucide="handshake"></i></div>
+          </div>
+          <h4 class="value-title">Partnership</h4>
+          <p class="value-text">
+            We build long-term relationships based on mutual success, treating every client's goals as our own.
+          </p>
+        </div>
+
+        <div class="value-card-expanded animate-on-scroll" data-animation="fade-up" data-delay="400">
+          <div class="value-number">05</div>
+          <div class="value-icon-wrap">
+            <div class="value-icon"><i data-lucide="users"></i></div>
+          </div>
+          <h4 class="value-title">Diversity & Inclusion</h4>
+          <p class="value-text">
+            We champion diverse perspectives and create inclusive environments where everyone can thrive.
+          </p>
+        </div>
+
+        <div class="value-card-expanded animate-on-scroll" data-animation="fade-up" data-delay="500">
+          <div class="value-number">06</div>
+          <div class="value-icon-wrap">
+            <div class="value-icon"><i data-lucide="trending-up"></i></div>
+          </div>
+          <h4 class="value-title">Results Driven</h4>
+          <p class="value-text">
+            We measure success by the tangible impact we create for our clients, candidates, and communities.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ GLOBAL PRESENCE ═══════════════════════ -->
+  <section class="presence-section section-padding section-gray">
+    <div class="gradient-orb orb-section orb-presence-1"></div>
+    <div class="gradient-orb orb-section orb-presence-2"></div>
+
+    <div class="container">
+      <div class="section-header animate-on-scroll" data-animation="fade-up">
+        <span class="section-tag">Global Presence</span>
+        <h2 class="section-title">Where We Operate</h2>
+        <div class="divider-teal"></div>
+        <p class="section-subtitle">
+          Local expertise with global reach across North America and beyond
+        </p>
+      </div>
+
+      <div class="presence-grid">
+        <!-- Location 1 -->
+        <div class="location-card animate-on-scroll" data-animation="fade-up" data-delay="0">
+          <div class="location-icon">
+            <i data-lucide="map-pin"></i>
+          </div>
+          <h4 class="location-name">Montreal, QC</h4>
+          <p class="location-type">Global Headquarters</p>
+          <p class="location-desc">
+            Technology & Innovation Hub<br>
+            Financial Services Center
+          </p>
+        </div>
+
+        <!-- Location 2 -->
+        <div class="location-card animate-on-scroll" data-animation="fade-up" data-delay="100">
+          <div class="location-icon">
+            <i data-lucide="map-pin"></i>
+          </div>
+          <h4 class="location-name">Toronto, ON</h4>
+          <p class="location-type">Regional Office</p>
+          <p class="location-desc">
+            Financial Services<br>
+            Healthcare & Life Sciences
+          </p>
+        </div>
+
+        <!-- Location 3 -->
+        <div class="location-card animate-on-scroll" data-animation="fade-up" data-delay="200">
+          <div class="location-icon">
+            <i data-lucide="map-pin"></i>
+          </div>
+          <h4 class="location-name">British Columbia</h4>
+          <p class="location-type">Regional Office</p>
+          <p class="location-desc">
+            Technology & Engineering<br>
+            Clean Energy Solutions
+          </p>
+        </div>
+
+        <!-- Location 4 -->
+        <div class="location-card animate-on-scroll" data-animation="fade-up" data-delay="300">
+          <div class="location-icon">
+            <i data-lucide="map-pin"></i>
+          </div>
+          <h4 class="location-name">New York, NY</h4>
+          <p class="location-type">US Headquarters</p>
+          <p class="location-desc">
+            Financial Services<br>
+            Consulting Excellence
+          </p>
+        </div>
+      </div>
+
+      <!-- Global Stats -->
+      <div class="global-stats animate-on-scroll" data-animation="fade-up">
+        <div class="global-stat">
+          <div class="stat-icon"><i data-lucide="building-2"></i></div>
+          <div class="stat-content">
+            <div class="stat-value">4</div>
+            <div class="stat-label">Office Locations</div>
+          </div>
+        </div>
+        <div class="global-stat">
+          <div class="stat-icon"><i data-lucide="globe"></i></div>
+          <div class="stat-content">
+            <div class="stat-value">35+</div>
+            <div class="stat-label">Countries Served</div>
+          </div>
+        </div>
+        <div class="global-stat">
+          <div class="stat-icon"><i data-lucide="users-round"></i></div>
+          <div class="stat-content">
+            <div class="stat-value">200+</div>
+            <div class="stat-label">Team Members</div>
+          </div>
+        </div>
+        <div class="global-stat">
+          <div class="stat-icon"><i data-lucide="clock"></i></div>
+          <div class="stat-content">
+            <div class="stat-value">24/7</div>
+            <div class="stat-label">Global Support</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CTA SECTION ═══════════════════════ -->
+  <section class="cta-section">
+    <canvas id="ctaParticleCanvas" class="particle-canvas cta-particles"></canvas>
+    <div class="gradient-orb orb-section orb-cta-1"></div>
+    <div class="gradient-orb orb-section orb-cta-2"></div>
+
+    <div class="container cta-content animate-on-scroll" data-animation="fade-up">
+      <span class="cta-tag">Join Our Journey</span>
+      <h2 class="cta-title">Ready to Transform Your Workforce?</h2>
+      <p class="cta-text">
+        Partner with DevRise Solutions to unlock your organization's full potential through exceptional talent, strategic consulting, and innovative training programs.
+      </p>
+      <div class="cta-actions">
+        <a href="{% url 'website:contact' %}" class="btn-primary-corporate btn-hover-scale">
+          Get Started Today
+          <i data-lucide="arrow-right" class="btn-icon"></i>
+        </a>
+        <a href="{% url 'website:home' %}#services" class="btn-outline-corporate btn-hover-scale">
+          Explore Services
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <!-- Top Row -->
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="logo-icon">
+              <span class="logo-letter">D</span>
+            </div>
+            <div class="logo-text">
+              <span class="logo-name">DevRise</span>
+              <span class="logo-sub">Solutions</span>
+            </div>
+          </div>
+          <p class="footer-brand-text">
+            Empowering organizations worldwide through talent, consulting, and education.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Email"><i data-lucide="mail"></i></a>
+          </div>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="{% url 'website:home' %}#services">Talent Staffing</a></li>
+            <li><a href="{% url 'website:home' %}#services">Consulting Services</a></li>
+            <li><a href="{% url 'website:home' %}#services">DevRise University</a></li>
+            <li><a href="{% url 'website:home' %}#services">Managed Solutions</a></li>
+          </ul>
+        </div>
+
+        <!-- Company -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="{% url 'website:about' %}">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">News &amp; Insights</a></li>
+          </ul>
+        </div>
+
+        <!-- Industries -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="{% url 'website:home' %}#industries">Technology</a></li>
+            <li><a href="{% url 'website:home' %}#industries">Financial Services</a></li>
+            <li><a href="{% url 'website:home' %}#industries">Healthcare</a></li>
+            <li><a href="{% url 'website:home' %}#industries">Energy &amp; Utilities</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="#">Case Studies</a></li>
+            <li><a href="#">Whitepapers</a></li>
+            <li><a href="#">Events</a></li>
+            <li><a href="{% url 'website:contact' %}">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-contact">
+        <div class="contact-info">
+          <span class="contact-item">
+            <i data-lucide="map-pin" class="contact-icon"></i>
+            Montreal · Toronto · British Columbia · New York
+          </span>
+          <span class="contact-item">
+            <i data-lucide="phone" class="contact-icon"></i>
+            +1 (450)499-5592
+          </span>
+        </div>
+      </div>
+
+      <!-- Bottom Row -->
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 DevRise Solutions. All rights reserved.</p>
+        <div class="legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="{% static 'js/main.js' %}"></script>
+  <script src="{% static 'js/about.js' %}"></script>
+</body>
+</html>

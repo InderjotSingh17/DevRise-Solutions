@@ -1,0 +1,520 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Services | DevRise Solutions</title>
+  <meta name="description" content="Explore DevRise Solutions' comprehensive services: Talent Staffing, Consulting, and DevRise University. Transform your workforce with our integrated solutions." />
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="{% static 'css/styles.css' %}" />
+  <link rel="stylesheet" href="{% static 'css/services.css' %}" />
+</head>
+<body>
+  <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+  <nav id="navbar" class="navbar navbar-solid">
+    <div class="nav-container">
+      <a href="{% url 'website:home' %}" class="nav-logo">
+        <div class="logo-icon">
+          <span class="logo-letter">D</span>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">DevRise</span>
+          <span class="logo-sub">Solutions</span>
+        </div>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <div class="nav-item">
+          <a href="{% url 'website:about' %}" class="nav-link">About</a>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="{% url 'website:services' %}" class="nav-link active">
+            Services <i data-lucide="chevron-down" class="nav-chevron"></i>
+          </a>
+          <div class="dropdown-menu">
+            <a href="#talent-staffing" class="dropdown-link">Talent Staffing</a>
+            <a href="#consulting" class="dropdown-link">Consulting Services</a>
+            <a href="#university" class="dropdown-link">DevRise University</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="{% url 'website:industries' %}" class="nav-link">Industries</a>
+        </div>
+        <div class="nav-item">
+          <a href="{% url 'website:insights' %}" class="nav-link">Insights</a>
+        </div>
+        <div class="nav-item">
+          <a href="{% url 'website:careers' %}" class="nav-link">Careers</a>
+        </div>
+      </div>
+
+      <a href="{% url 'website:contact' %}" class="btn-primary-corporate nav-cta">Get in Touch</a>
+
+      <button id="mobileToggle" class="mobile-toggle" aria-label="Toggle menu">
+        <i data-lucide="menu" id="menuIcon"></i>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="{% url 'website:about' %}" class="mobile-link">About</a>
+      <a href="{% url 'website:services' %}" class="mobile-link">Services</a>
+      <a href="{% url 'website:industries' %}" class="mobile-link">Industries</a>
+      <a href="{% url 'website:insights' %}" class="mobile-link">Insights</a>
+      <a href="{% url 'website:careers' %}" class="mobile-link">Careers</a>
+      <a href="{% url 'website:contact' %}" class="btn-primary-corporate mobile-cta">Get in Touch</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════ SERVICES HERO ═══════════════════════ -->
+  <section class="services-hero">
+    <div class="gradient-orb orb-hero-1"></div>
+    <div class="gradient-orb orb-hero-2"></div>
+    <canvas id="servicesParticleCanvas" class="particle-canvas"></canvas>
+    
+    <div class="container services-hero-content">
+      <div class="breadcrumb">
+        <a href="{% url 'website:home' %}">Home</a>
+        <i data-lucide="chevron-right"></i>
+        <span>Services</span>
+      </div>
+      
+      <h1 class="services-hero-title animate-on-scroll" data-animation="fade-up">
+        Integrated <span class="text-gradient-teal">Workforce Solutions</span>
+      </h1>
+      
+      <p class="services-hero-subtitle animate-on-scroll" data-animation="fade-up" data-delay="200">
+        Three powerful divisions working in harmony to deliver exceptional talent, strategic expertise, and workforce development for global enterprises.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ TALENT STAFFING ═══════════════════════ -->
+  <section id="talent-staffing" class="service-detail-section section-padding">
+    <div class="container">
+      <div class="service-detail-grid">
+        
+        <div class="service-content animate-on-scroll" data-animation="fade-right">
+          <div class="service-badge">
+            <i data-lucide="users"></i>
+            <span>Division 01</span>
+          </div>
+          
+          <h2 class="service-title">Talent Staffing & Workforce Solutions</h2>
+          <div class="divider-teal divider-left"></div>
+          
+          <p class="service-intro">
+            Connect with exceptional professionals who drive innovation and growth. Our talent acquisition experts leverage deep industry knowledge and a global network to deliver the right people at the right time.
+          </p>
+
+          <div class="service-offerings">
+            <h3 class="offerings-title">Our Offerings</h3>
+            
+            <div class="offering-item">
+              <div class="offering-icon">
+                <i data-lucide="briefcase"></i>
+              </div>
+              <div class="offering-content">
+                <h4>Contract & Direct Hire</h4>
+                <p>Flexible staffing solutions for short-term projects or permanent placements across all skill levels.</p>
+              </div>
+            </div>
+
+            <div class="offering-item">
+              <div class="offering-icon">
+                <i data-lucide="users-round"></i>
+              </div>
+              <div class="offering-content">
+                <h4>Managed Services Programs (MSP)</h4>
+                <p>End-to-end contingent workforce management with full visibility and control.</p>
+              </div>
+            </div>
+
+            <div class="offering-item">
+              <div class="offering-icon">
+                <i data-lucide="target"></i>
+              </div>
+              <div class="offering-content">
+                <h4>Recruitment Process Outsourcing (RPO)</h4>
+                <p>Complete recruitment lifecycle management to scale your hiring operations efficiently.</p>
+              </div>
+            </div>
+
+            <div class="offering-item">
+              <div class="offering-icon">
+                <i data-lucide="search"></i>
+              </div>
+              <div class="offering-content">
+                <h4>Executive Search</h4>
+                <p>Strategic C-suite and senior leadership recruitment for transformative hires.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="{% url 'website:contact' %}" class="btn-primary-corporate btn-hover-scale">
+            Request Talent Solutions
+            <i data-lucide="arrow-right" class="btn-icon"></i>
+          </a>
+        </div>
+
+        <div class="service-visual animate-on-scroll" data-animation="fade-left">
+          <div class="stats-card">
+            <div class="stat-item">
+              <div class="stat-number">12K+</div>
+              <div class="stat-label">Professionals Placed</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">95%</div>
+              <div class="stat-label">Client Satisfaction</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">48hrs</div>
+              <div class="stat-label">Average Time to Shortlist</div>
+            </div>
+          </div>
+
+          <div class="features-card">
+            <h4>Why Choose Us</h4>
+            <ul class="features-list">
+              <li><i data-lucide="check-circle"></i> <span>Access to 500K+ pre-vetted professionals</span></li>
+              <li><i data-lucide="check-circle"></i> <span>AI-powered candidate matching</span></li>
+              <li><i data-lucide="check-circle"></i> <span>Industry-specific recruiters</span></li>
+              <li><i data-lucide="check-circle"></i> <span>Diversity-focused sourcing</span></li>
+              <li><i data-lucide="check-circle"></i> <span>90-day replacement guarantee</span></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CONSULTING SERVICES ═══════════════════════ -->
+  <section id="consulting" class="service-detail-section section-padding section-gray">
+    <div class="gradient-orb orb-section orb-consulting-1"></div>
+    <div class="gradient-orb orb-section orb-consulting-2"></div>
+
+    <div class="container">
+      <div class="service-detail-grid reverse">
+        
+        <div class="service-visual animate-on-scroll" data-animation="fade-right">
+          <div class="stats-card">
+            <div class="stat-item">
+              <div class="stat-number">$2.5B+</div>
+              <div class="stat-label">Projects Delivered</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">200+</div>
+              <div class="stat-label">Consultants Worldwide</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">98%</div>
+              <div class="stat-label">On-Time Delivery</div>
+            </div>
+          </div>
+
+          <div class="features-card">
+            <h4>Expertise Areas</h4>
+            <ul class="features-list">
+              <li><i data-lucide="check-circle"></i> <span>Cloud & Infrastructure</span></li>
+              <li><i data-lucide="check-circle"></i> <span>Cybersecurity & Compliance</span></li>
+              <li><i data-lucide="check-circle"></i> <span>Data & Analytics</span></li>
+              <li><i data-lucide="check-circle"></i> <span>Digital Transformation</span></li>
+              <li><i data-lucide="check-circle"></i> <span>Process Optimization</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service-content animate-on-scroll" data-animation="fade-left">
+          <div class="service-badge">
+            <i data-lucide="lightbulb"></i>
+            <span>Division 02</span>
+          </div>
+          
+          <h2 class="service-title">Strategic Consulting Services</h2>
+          <div class="divider-teal divider-left"></div>
+          
+          <p class="service-intro">
+            Transform your business with expert guidance from our seasoned consultants. We partner with clients to navigate complex challenges, optimize operations, and deliver measurable results.
+          </p>
+
+          <div class="service-offerings">
+            <h3 class="offerings-title">Service Capabilities</h3>
+            
+            <div class="offering-item">
+              <div class="offering-icon">
+                <i data-lucide="cpu"></i>
+              </div>
+              <div class="offering-content">
+                <h4>Digital Transformation</h4>
+                <p>End-to-end technology modernization from legacy systems to cloud-native architectures.</p>
+              </div>
+            </div>
+
+            <div class="offering-item">
+              <div class="offering-icon">
+                <i data-lucide="trending-up"></i>
+              </div>
+              <div class="offering-content">
+                <h4>IT Strategy & Governance</h4>
+                <p>Strategic roadmaps aligned with business objectives and industry best practices.</p>
+              </div>
+            </div>
+
+            <div class="offering-item">
+              <div class="offering-icon">
+                <i data-lucide="layers"></i>
+              </div>
+              <div class="offering-content">
+                <h4>Enterprise Solutions</h4>
+                <p>Custom software development, ERP implementations, and system integrations.</p>
+              </div>
+            </div>
+
+            <div class="offering-item">
+              <div class="offering-icon">
+                <i data-lucide="shield"></i>
+              </div>
+              <div class="offering-content">
+                <h4>Risk & Compliance</h4>
+                <p>Security assessments, regulatory compliance, and risk mitigation strategies.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="{% url 'website:contact' %}" class="btn-primary-corporate btn-hover-scale">
+            Request Consultation
+            <i data-lucide="arrow-right" class="btn-icon"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ DEVRISE UNIVERSITY ═══════════════════════ -->
+  <section id="university" class="service-detail-section section-padding">
+    <div class="container">
+      <div class="service-detail-grid">
+        
+        <div class="service-content animate-on-scroll" data-animation="fade-right">
+          <div class="service-badge">
+            <i data-lucide="graduation-cap"></i>
+            <span>Division 03</span>
+          </div>
+          
+          <h2 class="service-title">DevRise University</h2>
+          <div class="divider-teal divider-left"></div>
+          
+          <p class="service-intro">
+            Bridge the skills gap with world-class training and education programs. DevRise University delivers accredited courses, professional certifications, and corporate training designed for tomorrow's workforce.
+          </p>
+
+          <div class="service-offerings">
+            <h3 class="offerings-title">Program Offerings</h3>
+            
+            <div class="offering-item">
+              <div class="offering-icon">
+                <i data-lucide="book-open"></i>
+              </div>
+              <div class="offering-content">
+                <h4>Graduate Programs</h4>
+                <p>Master's degrees in Technology Management, Data Science, and Cybersecurity.</p>
+              </div>
+            </div>
+
+            <div class="offering-item">
+              <div class="offering-icon">
+                <i data-lucide="award"></i>
+              </div>
+              <div class="offering-content">
+                <h4>Professional Certifications</h4>
+                <p>Industry-recognized credentials in cloud computing, project management, and more.</p>
+              </div>
+            </div>
+
+            <div class="offering-item">
+              <div class="offering-icon">
+                <i data-lucide="users"></i>
+              </div>
+              <div class="offering-content">
+                <h4>Corporate Training</h4>
+                <p>Custom programs to upskill your workforce in emerging technologies and methodologies.</p>
+              </div>
+            </div>
+
+            <div class="offering-item">
+              <div class="offering-icon">
+                <i data-lucide="rocket"></i>
+              </div>
+              <div class="offering-content">
+                <h4>Bootcamps & Accelerators</h4>
+                <p>Intensive 12-16 week programs for career transition and skill acceleration.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="{% url 'website:contact' %}" class="btn-primary-corporate btn-hover-scale">
+            Explore Programs
+            <i data-lucide="arrow-right" class="btn-icon"></i>
+          </a>
+        </div>
+
+        <div class="service-visual animate-on-scroll" data-animation="fade-left">
+          <div class="stats-card">
+            <div class="stat-item">
+              <div class="stat-number">15K+</div>
+              <div class="stat-label">Graduates</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">85%</div>
+              <div class="stat-label">Job Placement Rate</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">50+</div>
+              <div class="stat-label">Courses Available</div>
+            </div>
+          </div>
+
+          <div class="features-card">
+            <h4>Learning Features</h4>
+            <ul class="features-list">
+              <li><i data-lucide="check-circle"></i> <span>100% online & flexible scheduling</span></li>
+              <li><i data-lucide="check-circle"></i> <span>Expert instructors from top companies</span></li>
+              <li><i data-lucide="check-circle"></i> <span>Hands-on projects & capstones</span></li>
+              <li><i data-lucide="check-circle"></i> <span>Career services & job placement</span></li>
+              <li><i data-lucide="check-circle"></i> <span>Industry partnerships & internships</span></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CTA SECTION ═══════════════════════ -->
+  <section class="cta-section">
+    <canvas id="ctaParticleCanvas" class="particle-canvas cta-particles"></canvas>
+    <div class="gradient-orb orb-section orb-cta-1"></div>
+    <div class="gradient-orb orb-section orb-cta-2"></div>
+
+    <div class="container cta-content animate-on-scroll" data-animation="fade-up">
+      <span class="cta-tag">Ready to Get Started?</span>
+      <h2 class="cta-title">Let's Build Your Workforce Strategy</h2>
+      <p class="cta-text">
+        Connect with our experts to discuss how our integrated solutions can help you achieve your business objectives.
+      </p>
+      <div class="cta-actions">
+        <a href="{% url 'website:contact' %}" class="btn-primary-corporate btn-hover-scale">
+          Schedule a Consultation
+          <i data-lucide="arrow-right" class="btn-icon"></i>
+        </a>
+        <a href="{% url 'website:about' %}" class="btn-outline-corporate btn-hover-scale">
+          Learn More About Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="logo-icon">
+              <span class="logo-letter">D</span>
+            </div>
+            <div class="logo-text">
+              <span class="logo-name">DevRise</span>
+              <span class="logo-sub">Solutions</span>
+            </div>
+          </div>
+          <p class="footer-brand-text">
+            Empowering organizations worldwide through talent, consulting, and education.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Email"><i data-lucide="mail"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="#talent-staffing">Talent Staffing</a></li>
+            <li><a href="#consulting">Consulting Services</a></li>
+            <li><a href="#university">DevRise University</a></li>
+            <li><a href="{% url 'website:services' %}">All Services</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="{% url 'website:about' %}">About Us</a></li>
+            <li><a href="{% url 'website:careers' %}">Careers</a></li>
+            <li><a href="{% url 'website:insights' %}">News &amp; Insights</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="{% url 'website:industries' %}">Technology</a></li>
+            <li><a href="{% url 'website:industries' %}">Financial Services</a></li>
+            <li><a href="{% url 'website:industries' %}">Healthcare</a></li>
+            <li><a href="{% url 'website:industries' %}">Energy &amp; Utilities</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="#">Case Studies</a></li>
+            <li><a href="#">Whitepapers</a></li>
+            <li><a href="#">Events</a></li>
+            <li><a href="{% url 'website:contact' %}">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-contact">
+        <div class="contact-info">
+          <span class="contact-item">
+            <i data-lucide="map-pin" class="contact-icon"></i>
+            Montreal · Toronto · British Columbia · New York
+          </span>
+          <span class="contact-item">
+            <i data-lucide="phone" class="contact-icon"></i>
+            +1 (450)499-5592
+          </span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 DevRise Solutions. All rights reserved.</p>
+        <div class="legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="{% static 'js/main.js' %}"></script>
+  <script src="{% static 'js/services.js' %}"></script>
+</body>
+</html>

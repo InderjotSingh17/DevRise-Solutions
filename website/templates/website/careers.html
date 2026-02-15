@@ -1,0 +1,287 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Careers | DevRise Solutions</title>
+  <meta name="description" content="Join the DevRise Solutions team. Explore career opportunities in talent solutions, consulting, and education." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <link rel="stylesheet" href="{% static 'css/styles.css' %}" />
+  <link rel="stylesheet" href="{% static 'css/careers.css' %}" />
+</head>
+<body>
+  <nav id="navbar" class="navbar navbar-solid">
+    <div class="nav-container">
+      <a href="{% url 'website:home' %}" class="nav-logo">
+        <div class="logo-icon"><span class="logo-letter">D</span></div>
+        <div class="logo-text">
+          <span class="logo-name">DevRise</span>
+          <span class="logo-sub">Solutions</span>
+        </div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <div class="nav-item"><a href="{% url 'website:about' %}" class="nav-link">About</a></div>
+        <div class="nav-item has-dropdown">
+          <a href="{% url 'website:services' %}" class="nav-link">Services <i data-lucide="chevron-down" class="nav-chevron"></i></a>
+          <div class="dropdown-menu">
+            <a href="{% url 'website:services' %}#talent-staffing" class="dropdown-link">Talent Staffing</a>
+            <a href="{% url 'website:services' %}#consulting" class="dropdown-link">Consulting Services</a>
+            <a href="{% url 'website:services' %}#university" class="dropdown-link">DevRise University</a>
+          </div>
+        </div>
+        <div class="nav-item"><a href="{% url 'website:industries' %}" class="nav-link">Industries</a></div>
+        <div class="nav-item"><a href="{% url 'website:insights' %}" class="nav-link">Insights</a></div>
+        <div class="nav-item"><a href="{% url 'website:careers' %}" class="nav-link active">Careers</a></div>
+      </div>
+      <a href="{% url 'website:contact' %}" class="btn-primary-corporate nav-cta">Get in Touch</a>
+      <button id="mobileToggle" class="mobile-toggle" aria-label="Toggle menu"><i data-lucide="menu" id="menuIcon"></i></button>
+    </div>
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="{% url 'website:about' %}" class="mobile-link">About</a>
+      <a href="{% url 'website:services' %}" class="mobile-link">Services</a>
+      <a href="{% url 'website:industries' %}" class="mobile-link">Industries</a>
+      <a href="{% url 'website:insights' %}" class="mobile-link">Insights</a>
+      <a href="{% url 'website:careers' %}" class="mobile-link">Careers</a>
+      <a href="{% url 'website:contact' %}" class="btn-primary-corporate mobile-cta">Get in Touch</a>
+    </div>
+  </nav>
+
+  <section class="careers-hero">
+    <div class="gradient-orb orb-hero-1"></div>
+    <div class="gradient-orb orb-hero-2"></div>
+    <canvas id="careersParticleCanvas" class="particle-canvas"></canvas>
+    <div class="container careers-hero-content">
+      <div class="breadcrumb">
+        <a href="{% url 'website:home' %}">Home</a>
+        <i data-lucide="chevron-right"></i>
+        <span>Careers</span>
+      </div>
+      <h1 class="careers-hero-title animate-on-scroll" data-animation="fade-up">
+        Shape the <span class="text-gradient-teal">Future of Work</span>
+      </h1>
+      <p class="careers-hero-subtitle animate-on-scroll" data-animation="fade-up" data-delay="200">
+        Join a team of passionate professionals making a global impact
+      </p>
+    </div>
+  </section>
+
+  <section class="why-devrise-section section-padding">
+    <div class="container">
+      <div class="section-header animate-on-scroll" data-animation="fade-up">
+        <span class="section-tag">Why DevRise</span>
+        <h2 class="section-title">Build Your Career With Us</h2>
+        <div class="divider-teal"></div>
+        <p class="section-subtitle">We invest in our people and create opportunities for growth</p>
+      </div>
+
+      <div class="benefits-grid">
+        <div class="benefit-card animate-on-scroll" data-animation="fade-up" data-delay="0">
+          <div class="benefit-icon"><i data-lucide="trending-up"></i></div>
+          <h3 class="benefit-title">Career Growth</h3>
+          <p class="benefit-text">Clear advancement paths, mentorship programs, and continuous learning opportunities.</p>
+        </div>
+
+        <div class="benefit-card animate-on-scroll" data-animation="fade-up" data-delay="100">
+          <div class="benefit-icon"><i data-lucide="globe-2"></i></div>
+          <h3 class="benefit-title">Global Impact</h3>
+          <p class="benefit-text">Work on projects that transform organizations across 35+ countries.</p>
+        </div>
+
+        <div class="benefit-card animate-on-scroll" data-animation="fade-up" data-delay="200">
+          <div class="benefit-icon"><i data-lucide="users"></i></div>
+          <h3 class="benefit-title">Collaborative Culture</h3>
+          <p class="benefit-text">Join diverse, high-performing teams that value innovation and creativity.</p>
+        </div>
+
+        <div class="benefit-card animate-on-scroll" data-animation="fade-up" data-delay="300">
+          <div class="benefit-icon"><i data-lucide="heart"></i></div>
+          <h3 class="benefit-title">Comprehensive Benefits</h3>
+          <p class="benefit-text">Health insurance, 401(k) matching, flexible PTO, and wellness programs.</p>
+        </div>
+
+        <div class="benefit-card animate-on-scroll" data-animation="fade-up" data-delay="400">
+          <div class="benefit-icon"><i data-lucide="home"></i></div>
+          <h3 class="benefit-title">Work-Life Balance</h3>
+          <p class="benefit-text">Hybrid work options, flexible schedules, and family-friendly policies.</p>
+        </div>
+
+        <div class="benefit-card animate-on-scroll" data-animation="fade-up" data-delay="500">
+          <div class="benefit-icon"><i data-lucide="award"></i></div>
+          <h3 class="benefit-title">Recognition & Rewards</h3>
+          <p class="benefit-text">Performance bonuses, employee awards, and career milestone celebrations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="open-positions-section section-padding section-gray">
+    <div class="container">
+      <div class="section-header animate-on-scroll" data-animation="fade-up">
+        <span class="section-tag">Open Positions</span>
+        <h2 class="section-title">Current Opportunities</h2>
+        <div class="divider-teal"></div>
+      </div>
+
+      <div class="positions-list">
+        <div class="position-card animate-on-scroll" data-animation="fade-up" data-delay="0">
+          <div class="position-header">
+            <div>
+              <h3 class="position-title">Senior Technical Recruiter</h3>
+              <div class="position-meta">
+                <span><i data-lucide="map-pin"></i> Toronto, ON</span>
+                <span><i data-lucide="briefcase"></i> Full-Time</span>
+                <span><i data-lucide="clock"></i> Hybrid</span>
+              </div>
+            </div>
+            <a href="{% url 'website:contact' %}" class="position-apply-btn">Apply Now</a>
+          </div>
+          <p class="position-description">Lead technical recruitment efforts for top tech clients. 5+ years experience in IT staffing required.</p>
+        </div>
+
+        <div class="position-card animate-on-scroll" data-animation="fade-up" data-delay="100">
+          <div class="position-header">
+            <div>
+              <h3 class="position-title">Management Consultant</h3>
+              <div class="position-meta">
+                <span><i data-lucide="map-pin"></i> New York, NY</span>
+                <span><i data-lucide="briefcase"></i> Full-Time</span>
+                <span><i data-lucide="clock"></i> Hybrid</span>
+              </div>
+            </div>
+            <a href="{% url 'website:contact' %}" class="position-apply-btn">Apply Now</a>
+          </div>
+          <p class="position-description">Drive digital transformation projects for Fortune 500 clients. MBA or equivalent experience preferred.</p>
+        </div>
+
+        <div class="position-card animate-on-scroll" data-animation="fade-up" data-delay="200">
+          <div class="position-header">
+            <div>
+              <h3 class="position-title">Curriculum Developer</h3>
+              <div class="position-meta">
+                <span><i data-lucide="map-pin"></i> Remote</span>
+                <span><i data-lucide="briefcase"></i> Full-Time</span>
+                <span><i data-lucide="clock"></i> Remote</span>
+              </div>
+            </div>
+            <a href="{% url 'website:contact' %}" class="position-apply-btn">Apply Now</a>
+          </div>
+          <p class="position-description">Create engaging technical training content for DevRise University. Experience in instructional design required.</p>
+        </div>
+
+        <div class="position-card animate-on-scroll" data-animation="fade-up" data-delay="300">
+          <div class="position-header">
+            <div>
+              <h3 class="position-title">Business Development Manager</h3>
+              <div class="position-meta">
+                <span><i data-lucide="map-pin"></i> Montreal, QC</span>
+                <span><i data-lucide="briefcase"></i> Full-Time</span>
+                <span><i data-lucide="clock"></i> Hybrid</span>
+              </div>
+            </div>
+            <a href="{% url 'website:contact' %}" class="position-apply-btn">Apply Now</a>
+          </div>
+          <p class="position-description">Expand our client base in the financial services sector. 3+ years B2B sales experience required.</p>
+        </div>
+      </div>
+
+      <div class="view-all-positions animate-on-scroll" data-animation="fade-up">
+        <a href="{% url 'website:contact' %}" class="btn-primary-corporate btn-hover-scale">
+          View All Positions <i data-lucide="arrow-right" class="btn-icon"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <canvas id="ctaParticleCanvas" class="particle-canvas cta-particles"></canvas>
+    <div class="gradient-orb orb-section orb-cta-1"></div>
+    <div class="gradient-orb orb-section orb-cta-2"></div>
+    <div class="container cta-content animate-on-scroll" data-animation="fade-up">
+      <span class="cta-tag">Join Our Team</span>
+      <h2 class="cta-title">Don't See Your Role?</h2>
+      <p class="cta-text">
+        We're always looking for talented individuals. Send us your resume and let's explore opportunities together.
+      </p>
+      <div class="cta-actions">
+        <a href="{% url 'website:contact' %}" class="btn-primary-corporate btn-hover-scale">
+          Submit Your Resume <i data-lucide="arrow-right" class="btn-icon"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="logo-icon"><span class="logo-letter">D</span></div>
+            <div class="logo-text"><span class="logo-name">DevRise</span><span class="logo-sub">Solutions</span></div>
+          </div>
+          <p class="footer-brand-text">Empowering organizations worldwide through talent, consulting, and education.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Email"><i data-lucide="mail"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="{% url 'website:services' %}#talent-staffing">Talent Staffing</a></li>
+            <li><a href="{% url 'website:services' %}#consulting">Consulting Services</a></li>
+            <li><a href="{% url 'website:services' %}#university">DevRise University</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="{% url 'website:about' %}">About Us</a></li>
+            <li><a href="{% url 'website:careers' %}">Careers</a></li>
+            <li><a href="{% url 'website:insights' %}">News &amp; Insights</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="{% url 'website:industries' %}">Technology</a></li>
+            <li><a href="{% url 'website:industries' %}">Financial Services</a></li>
+            <li><a href="{% url 'website:industries' %}">Healthcare</a></li>
+            <li><a href="{% url 'website:industries' %}">Energy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="#">Case Studies</a></li>
+            <li><a href="#">Whitepapers</a></li>
+            <li><a href="#">Events</a></li>
+            <li><a href="{% url 'website:contact' %}">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-contact">
+        <div class="contact-info">
+          <span class="contact-item"><i data-lucide="map-pin" class="contact-icon"></i> Montreal · Toronto · British Columbia · New York</span>
+          <span class="contact-item"><i data-lucide="phone" class="contact-icon"></i> +1 (450)499-5592</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 DevRise Solutions. All rights reserved.</p>
+        <div class="legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="{% static 'js/main.js' %}"></script>
+  <script src="{% static 'js/careers.js' %}"></script>
+</body>
+</html>

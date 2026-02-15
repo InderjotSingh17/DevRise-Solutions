@@ -1,0 +1,287 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insights & Perspectives | DevRise Solutions</title>
+  <meta name="description" content="Latest insights on workforce trends, technology, and industry perspectives from DevRise Solutions experts." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <link rel="stylesheet" href="{% static 'css/styles.css' %}" />
+  <link rel="stylesheet" href="{% static 'css/insights.css' %}" />
+</head>
+<body>
+  <nav id="navbar" class="navbar navbar-solid">
+    <div class="nav-container">
+      <a href="{% url 'website:home' %}" class="nav-logo">
+        <div class="logo-icon"><span class="logo-letter">D</span></div>
+        <div class="logo-text">
+          <span class="logo-name">DevRise</span>
+          <span class="logo-sub">Solutions</span>
+        </div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <div class="nav-item"><a href="{% url 'website:about' %}" class="nav-link">About</a></div>
+        <div class="nav-item has-dropdown">
+          <a href="{% url 'website:services' %}" class="nav-link">Services <i data-lucide="chevron-down" class="nav-chevron"></i></a>
+          <div class="dropdown-menu">
+            <a href="{% url 'website:services' %}#talent-staffing" class="dropdown-link">Talent Staffing</a>
+            <a href="{% url 'website:services' %}#consulting" class="dropdown-link">Consulting Services</a>
+            <a href="{% url 'website:services' %}#university" class="dropdown-link">DevRise University</a>
+          </div>
+        </div>
+        <div class="nav-item"><a href="{% url 'website:industries' %}" class="nav-link">Industries</a></div>
+        <div class="nav-item"><a href="{% url 'website:insights' %}" class="nav-link active">Insights</a></div>
+        <div class="nav-item"><a href="{% url 'website:careers' %}" class="nav-link">Careers</a></div>
+      </div>
+      <a href="{% url 'website:contact' %}" class="btn-primary-corporate nav-cta">Get in Touch</a>
+      <button id="mobileToggle" class="mobile-toggle" aria-label="Toggle menu">
+        <i data-lucide="menu" id="menuIcon"></i>
+      </button>
+    </div>
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="{% url 'website:about' %}" class="mobile-link">About</a>
+      <a href="{% url 'website:services' %}" class="mobile-link">Services</a>
+      <a href="{% url 'website:industries' %}" class="mobile-link">Industries</a>
+      <a href="{% url 'website:insights' %}" class="mobile-link">Insights</a>
+      <a href="{% url 'website:careers' %}" class="mobile-link">Careers</a>
+      <a href="{% url 'website:contact' %}" class="btn-primary-corporate mobile-cta">Get in Touch</a>
+    </div>
+  </nav>
+
+  <section class="insights-hero">
+    <div class="gradient-orb orb-hero-1"></div>
+    <div class="gradient-orb orb-hero-2"></div>
+    <canvas id="insightsParticleCanvas" class="particle-canvas"></canvas>
+    <div class="container insights-hero-content">
+      <div class="breadcrumb">
+        <a href="{% url 'website:home' %}">Home</a>
+        <i data-lucide="chevron-right"></i>
+        <span>Insights</span>
+      </div>
+      <h1 class="insights-hero-title animate-on-scroll" data-animation="fade-up">
+        Insights & <span class="text-gradient-teal">Perspectives</span>
+      </h1>
+      <p class="insights-hero-subtitle animate-on-scroll" data-animation="fade-up" data-delay="200">
+        Expert analysis on workforce trends, technology, and the future of work
+      </p>
+    </div>
+  </section>
+
+  <section class="insights-filter-section section-padding-sm">
+    <div class="container">
+      <div class="filter-controls animate-on-scroll" data-animation="fade-up">
+        <button class="filter-btn active" data-filter="all">All Articles</button>
+        <button class="filter-btn" data-filter="workforce">Workforce Trends</button>
+        <button class="filter-btn" data-filter="technology">Technology</button>
+        <button class="filter-btn" data-filter="education">Education</button>
+        <button class="filter-btn" data-filter="industry">Industry Insights</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="insights-content-section section-padding">
+    <div class="container">
+      <div class="insights-grid">
+        
+        <article class="insight-card animate-on-scroll" data-animation="fade-up" data-delay="0" data-category="workforce">
+          <div class="insight-image-wrap">
+            <div class="insight-image insight-placeholder">
+              <i data-lucide="trending-up"></i>
+            </div>
+          </div>
+          <div class="insight-content">
+            <div class="insight-meta">
+              <span class="insight-category">Workforce Trends</span>
+              <span class="insight-date"><i data-lucide="calendar"></i> Feb 10, 2026</span>
+            </div>
+            <h3 class="insight-title">The Future of Hybrid Workforces: 2026 Outlook</h3>
+            <p class="insight-excerpt">
+              How organizations are reshaping talent strategies to thrive in an increasingly distributed world. Key trends include flexible schedules, global hiring, and new collaboration tools.
+            </p>
+            <a href="#" class="insight-link">Read More <i data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="insight-card animate-on-scroll" data-animation="fade-up" data-delay="100" data-category="technology">
+          <div class="insight-image-wrap">
+            <div class="insight-image insight-placeholder">
+              <i data-lucide="cpu"></i>
+            </div>
+          </div>
+          <div class="insight-content">
+            <div class="insight-meta">
+              <span class="insight-category">Technology</span>
+              <span class="insight-date"><i data-lucide="calendar"></i> Feb 5, 2026</span>
+            </div>
+            <h3 class="insight-title">AI-Driven Talent Acquisition: A Strategic Imperative</h3>
+            <p class="insight-excerpt">
+              Leveraging artificial intelligence to identify, attract, and retain top-tier professionals at scale. Discover how AI is transforming recruitment workflows.
+            </p>
+            <a href="#" class="insight-link">Read More <i data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="insight-card animate-on-scroll" data-animation="fade-up" data-delay="200" data-category="education">
+          <div class="insight-image-wrap">
+            <div class="insight-image insight-placeholder">
+              <i data-lucide="graduation-cap"></i>
+            </div>
+          </div>
+          <div class="insight-content">
+            <div class="insight-meta">
+              <span class="insight-category">Education</span>
+              <span class="insight-date"><i data-lucide="calendar"></i> Jan 28, 2026</span>
+            </div>
+            <h3 class="insight-title">Closing the Skills Gap Through Corporate Training</h3>
+            <p class="insight-excerpt">
+              Why forward-thinking enterprises are investing in structured training and upskilling initiatives to build future-ready workforces.
+            </p>
+            <a href="#" class="insight-link">Read More <i data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="insight-card animate-on-scroll" data-animation="fade-up" data-delay="300" data-category="industry">
+          <div class="insight-image-wrap">
+            <div class="insight-image insight-placeholder">
+              <i data-lucide="shield"></i>
+            </div>
+          </div>
+          <div class="insight-content">
+            <div class="insight-meta">
+              <span class="insight-category">Industry Insights</span>
+              <span class="insight-date"><i data-lucide="calendar"></i> Jan 20, 2026</span>
+            </div>
+            <h3 class="insight-title">Cybersecurity Talent: Meeting the Growing Demand</h3>
+            <p class="insight-excerpt">
+              As cyber threats evolve, organizations face critical shortages in security talent. Strategies to attract and retain cybersecurity professionals.
+            </p>
+            <a href="#" class="insight-link">Read More <i data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="insight-card animate-on-scroll" data-animation="fade-up" data-delay="400" data-category="workforce">
+          <div class="insight-image-wrap">
+            <div class="insight-image insight-placeholder">
+              <i data-lucide="users"></i>
+            </div>
+          </div>
+          <div class="insight-content">
+            <div class="insight-meta">
+              <span class="insight-category">Workforce Trends</span>
+              <span class="insight-date"><i data-lucide="calendar"></i> Jan 15, 2026</span>
+            </div>
+            <h3 class="insight-title">Building Diverse & Inclusive Teams at Scale</h3>
+            <p class="insight-excerpt">
+              Data-driven approaches to diversity hiring that go beyond quotas. Creating truly inclusive workplaces that drive innovation and performance.
+            </p>
+            <a href="#" class="insight-link">Read More <i data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="insight-card animate-on-scroll" data-animation="fade-up" data-delay="500" data-category="technology">
+          <div class="insight-image-wrap">
+            <div class="insight-image insight-placeholder">
+              <i data-lucide="cloud"></i>
+            </div>
+          </div>
+          <div class="insight-content">
+            <div class="insight-meta">
+              <span class="insight-category">Technology</span>
+              <span class="insight-date"><i data-lucide="calendar"></i> Jan 8, 2026</span>
+            </div>
+            <h3 class="insight-title">Cloud Migration Success: Lessons from 100+ Projects</h3>
+            <p class="insight-excerpt">
+              Key insights from helping enterprises navigate complex cloud transformations. Common pitfalls and best practices for successful migrations.
+            </p>
+            <a href="#" class="insight-link">Read More <i data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="logo-icon"><span class="logo-letter">D</span></div>
+            <div class="logo-text">
+              <span class="logo-name">DevRise</span>
+              <span class="logo-sub">Solutions</span>
+            </div>
+          </div>
+          <p class="footer-brand-text">Empowering organizations worldwide through talent, consulting, and education.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Email"><i data-lucide="mail"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="{% url 'website:services' %}#talent-staffing">Talent Staffing</a></li>
+            <li><a href="{% url 'website:services' %}#consulting">Consulting Services</a></li>
+            <li><a href="{% url 'website:services' %}#university">DevRise University</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="{% url 'website:about' %}">About Us</a></li>
+            <li><a href="{% url 'website:careers' %}">Careers</a></li>
+            <li><a href="{% url 'website:insights' %}">News &amp; Insights</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="{% url 'website:industries' %}">Technology</a></li>
+            <li><a href="{% url 'website:industries' %}">Financial Services</a></li>
+            <li><a href="{% url 'website:industries' %}">Healthcare</a></li>
+            <li><a href="{% url 'website:industries' %}">Energy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="#">Case Studies</a></li>
+            <li><a href="#">Whitepapers</a></li>
+            <li><a href="#">Events</a></li>
+            <li><a href="{% url 'website:contact' %}">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-contact">
+        <div class="contact-info">
+          <span class="contact-item">
+            <i data-lucide="map-pin" class="contact-icon"></i>
+            Montreal · Toronto · British Columbia · New York
+          </span>
+          <span class="contact-item">
+            <i data-lucide="phone" class="contact-icon"></i>
+            +1 (450)499-5592
+          </span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 DevRise Solutions. All rights reserved.</p>
+        <div class="legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="{% static 'js/main.js' %}"></script>
+  <script src="{% static 'js/insights.js' %}"></script>
+</body>
+</html>

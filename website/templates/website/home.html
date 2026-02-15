@@ -41,31 +41,31 @@
       <!-- Desktop Nav -->
       <div class="nav-links" id="navLinks">
         <div class="nav-item">
-          <a href="#about" class="nav-link">About</a>
+          <a href="{% url 'website:about' %}" class="nav-link">About</a>
         </div>
         <div class="nav-item has-dropdown">
-          <a href="#services" class="nav-link">
+          <a href="{% url 'website:services' %}" class="nav-link">
             Services <i data-lucide="chevron-down" class="nav-chevron"></i>
           </a>
           <div class="dropdown-menu">
-            <a href="#services" class="dropdown-link">Talent Staffing</a>
-            <a href="#services" class="dropdown-link">Consulting Services</a>
-            <a href="#services" class="dropdown-link">DevRise University</a>
+            <a href="{% url 'website:services' %}#talent-staffing" class="dropdown-link">Talent Staffing</a>
+            <a href="{% url 'website:services' %}#consulting" class="dropdown-link">Consulting Services</a>
+            <a href="{% url 'website:services' %}#university" class="dropdown-link">DevRise University</a>
           </div>
         </div>
         <div class="nav-item">
-          <a href="#industries" class="nav-link">Industries</a>
+          <a href="{% url 'website:industries' %}" class="nav-link">Industries</a>
         </div>
         <div class="nav-item">
-          <a href="#insights" class="nav-link">Insights</a>
+          <a href="{% url 'website:insights' %}" class="nav-link">Insights</a>
         </div>
         <div class="nav-item">
-          <a href="#careers" class="nav-link">Careers</a>
+          <a href="{% url 'website:careers' %}" class="nav-link">Careers</a>
         </div>
       </div>
 
       <!-- Desktop CTA -->
-      <a href="#contact" class="btn-primary-corporate nav-cta">Get in Touch</a>
+      <a href="{% url 'website:contact' %}" class="btn-primary-corporate nav-cta">Get in Touch</a>
 
       <!-- Mobile Toggle -->
       <button id="mobileToggle" class="mobile-toggle" aria-label="Toggle menu">
@@ -75,12 +75,12 @@
 
     <!-- Mobile Menu -->
     <div id="mobileMenu" class="mobile-menu">
-      <a href="#about" class="mobile-link">About</a>
-      <a href="#services" class="mobile-link">Services</a>
-      <a href="#industries" class="mobile-link">Industries</a>
-      <a href="#insights" class="mobile-link">Insights</a>
-      <a href="#careers" class="mobile-link">Careers</a>
-      <a href="#contact" class="btn-primary-corporate mobile-cta">Get in Touch</a>
+      <a href="{% url 'website:about' %}" class="mobile-link">About</a>
+      <a href="{% url 'website:services' %}" class="mobile-link">Services</a>
+      <a href="{% url 'website:industries' %}" class="mobile-link">Industries</a>
+      <a href="{% url 'website:insights' %}" class="mobile-link">Insights</a>
+      <a href="{% url 'website:careers' %}" class="mobile-link">Careers</a>
+      <a href="{% url 'website:contact' %}" class="btn-primary-corporate mobile-cta">Get in Touch</a>
     </div>
   </nav>
 
@@ -127,7 +127,7 @@
             Explore Our Services
             <i data-lucide="arrow-right" class="btn-icon"></i>
           </a>
-          <a href="#about" class="btn-outline-corporate btn-hover-scale">
+          <a href="{% url 'website:about' %}" class="btn-outline-corporate btn-hover-scale">
             Learn More
           </a>
         </div>
@@ -337,6 +337,8 @@
           <text x="84" y="68" font-family="Arial,sans-serif" font-size="11" font-weight="400" fill="#777" letter-spacing="2">TRADING SOLUTIONS</text>
         </svg>
       </div>
+
+      <!-- SecureOps -->
       <div class="logo-tile">
         <svg class="logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 90">
           <rect x="0" y="15" width="60" height="60" rx="8" fill="#2d3e50"/>
@@ -377,6 +379,7 @@
           <text x="82" y="62" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#666" letter-spacing="1.5">CANADA'S AIRLINE</text>
         </svg>
       </div>
+
       <!-- DUPLICATE SET B for seamless loop -->
 
       <div class="logo-tile">
@@ -430,6 +433,44 @@
           <text x="26" y="60" font-family="Arial Black,sans-serif" font-size="20" font-weight="900" fill="#ffffff" text-anchor="middle">TS</text>
           <text x="84" y="46" font-family="Arial Black,sans-serif" font-size="22" font-weight="800" fill="#0077b6" letter-spacing="0.5">TS IMAGINE</text>
           <text x="84" y="68" font-family="Arial,sans-serif" font-size="11" font-weight="400" fill="#777" letter-spacing="2">TRADING SOLUTIONS</text>
+        </svg>
+      </div>
+
+      <div class="logo-tile">
+        <svg class="logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 90">
+          <rect x="0" y="15" width="60" height="60" rx="8" fill="#2d3e50"/>
+          <path d="M30,28 L30,52 L22,48 L22,32 Z" fill="#00d4aa" opacity="0.9"/>
+          <path d="M30,28 L38,32 L38,48 L30,52 Z" fill="#00d4aa" opacity="0.7"/>
+          <text x="72" y="44" font-family="Arial Black,sans-serif" font-size="24" font-weight="900" fill="#2d3e50" letter-spacing="0.5">SecureOps</text>
+          <text x="72" y="64" font-family="Arial,sans-serif" font-size="10" font-weight="500" fill="#666" letter-spacing="2">SECURITY OPERATIONS</text>
+        </svg>
+      </div>
+
+      <div class="logo-tile">
+        <svg class="logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 90">
+          <circle cx="35" cy="45" r="28" fill="#ff6b35" opacity="0.2"/>
+          <circle cx="35" cy="45" r="18" fill="#ff6b35"/>
+          <text x="35" y="52" font-family="Arial Black,sans-serif" font-size="18" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+          <text x="72" y="54" font-family="Arial Black,sans-serif" font-size="28" font-weight="900" fill="#2c3e50" letter-spacing="-0.5">Sherweb</text>
+        </svg>
+      </div>
+
+      <div class="logo-tile">
+        <svg class="logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 90">
+          <rect x="0" y="18" width="54" height="54" rx="2" fill="#86bc25"/>
+          <text x="27" y="56" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#ffffff" text-anchor="middle">D</text>
+          <text x="66" y="50" font-family="Arial,sans-serif" font-size="32" font-weight="300" fill="#0d0d0d" letter-spacing="-1">Deloitte</text>
+          <circle cx="265" cy="48" r="6" fill="#86bc25"/>
+        </svg>
+      </div>
+
+      <div class="logo-tile">
+        <svg class="logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 90">
+          <circle cx="40" cy="45" r="32" fill="#e4002b"/>
+          <circle cx="40" cy="45" r="20" fill="#ffffff"/>
+          <path d="M34,45 L40,35 L46,45 L40,48 Z" fill="#e4002b"/>
+          <text x="82" y="42" font-family="Arial Black,sans-serif" font-size="22" font-weight="900" fill="#0d0d0d" letter-spacing="0.5">AIR CANADA</text>
+          <text x="82" y="62" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#666" letter-spacing="1.5">CANADA'S AIRLINE</text>
         </svg>
       </div>
 
@@ -638,12 +679,9 @@
         training programs, our team is ready to help you achieve your goals.
       </p>
       <div class="cta-actions">
-        <a href="#" class="btn-primary-corporate btn-hover-scale">
+        <a href="{% url 'website:contact' %}" class="btn-primary-corporate btn-hover-scale">
           Schedule a Consultation
           <i data-lucide="arrow-right" class="btn-icon"></i>
-        </a>
-        <a href="#" class="btn-outline-corporate btn-hover-scale">
-          Contact Our Team
         </a>
       </div>
     </div>
@@ -679,10 +717,10 @@
         <div class="footer-col">
           <h4 class="footer-heading">Services</h4>
           <ul class="footer-links">
-            <li><a href="#">Talent Staffing</a></li>
-            <li><a href="#">Consulting Services</a></li>
-            <li><a href="#">DevRise University</a></li>
-            <li><a href="#">Managed Solutions</a></li>
+            <li><a href="{% url 'website:services' %}#talent-staffing">Talent Staffing</a></li>
+            <li><a href="{% url 'website:services' %}#consulting">Consulting Services</a></li>
+            <li><a href="{% url 'website:services' %}#university">DevRise University</a></li>
+            <li><a href="{% url 'website:services' %}">All Services</a></li>
           </ul>
         </div>
 
@@ -690,10 +728,9 @@
         <div class="footer-col">
           <h4 class="footer-heading">Company</h4>
           <ul class="footer-links">
-            <li><a href="#">About Us</a></li>
-            <li><a href="#">Leadership</a></li>
-            <li><a href="#">Careers</a></li>
-            <li><a href="#">News &amp; Insights</a></li>
+            <li><a href="{% url 'website:about' %}">About Us</a></li>
+            <li><a href="{% url 'website:careers' %}">Careers</a></li>
+            <li><a href="{% url 'website:insights' %}">News &amp; Insights</a></li>
           </ul>
         </div>
 
@@ -701,10 +738,10 @@
         <div class="footer-col">
           <h4 class="footer-heading">Industries</h4>
           <ul class="footer-links">
-            <li><a href="#">Technology</a></li>
-            <li><a href="#">Financial Services</a></li>
-            <li><a href="#">Healthcare</a></li>
-            <li><a href="#">Energy &amp; Utilities</a></li>
+            <li><a href="{% url 'website:industries' %}">Technology</a></li>
+            <li><a href="{% url 'website:industries' %}">Financial Services</a></li>
+            <li><a href="{% url 'website:industries' %}">Healthcare</a></li>
+            <li><a href="{% url 'website:industries' %}">Energy &amp; Utilities</a></li>
           </ul>
         </div>
 
@@ -715,10 +752,9 @@
             <li><a href="#">Case Studies</a></li>
             <li><a href="#">Whitepapers</a></li>
             <li><a href="#">Events</a></li>
-            <li><a href="#">Contact Us</a></li>
+            <li><a href="{% url 'website:contact' %}">Contact Us</a></li>
           </ul>
         </div>
-      </div>
 
       <!-- Contact Info -->
       <div class="footer-contact">
